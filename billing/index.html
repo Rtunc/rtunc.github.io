@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060709">
+  <meta name="description" content="Nguyen Thach Anh, Data Platform Engineer in Hanoi. Selected work in cloud infrastructure, streaming, and analytics.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 32'%3E%3Cpath fill='%23ff834c' d='M0 29 10 3h7L7 29zm10 0 9-23 5 11-4 12zm12-26h7l4 10 4-10h5L32 29z'/%3E%3C/svg%3E">
+  <title>Nguyen Thach Anh — Every Cent Counts</title>
+  <script type="module" crossorigin src="/assets/index-DEg6Hb1h.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-qoj5XuYN.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-CVgIXIuj.css">
+</head>
+<body>
+  <div id="stage" aria-hidden="true"><canvas></canvas></div>
+  <header>
+    <a class="brand" href="../#littlelives" aria-label="Back to the music box">
+      <svg width="32" height="34" viewBox="0 0 32 34" fill="currentColor" aria-hidden="true"><path d="m1 8 8-4v23l-8 4zm11-5 8-3v28l-8 4zm11 1 8 4v24l-8-4z"/></svg><span>Music box</span>
+    </a>
+    <nav aria-label="Main"><a href="#story">Story</a><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a></nav>
+    <div class="actions">
+      <button id="commands" aria-label="Open commands" title="Commands (Ctrl or ⌘ + K)"><svg viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9-1h7"/></svg></button>
+      <a class="pill outline" href="#contact">Let’s talk <svg><use href="#up"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section id="home">
+      <div class="intro">
+        <div class="label">Data Platform Engineer</div>
+        <h1>Every cent<br> <em>counts<span>.</span></em></h1>
+        <p>One sample invoice. Two payments. See how a $100 bill can turn into $200.</p>
+        <a class="enter" href="#story"><svg><use href="#down"/></svg>Trace the payment</a>
+      </div>
+    </section>
+    <section id="story">
+      <div>
+        <div class="label">Billing demo &nbsp; / &nbsp; Invoice 101</div>
+        <h2>One bill.<br> <em>Two receipts.</em></h2>
+        <p>A family pays a $100 school invoice in two installments. Pick a split. The balance should be zero.</p>
+        <label for="split">Payment split <output for="split">$60 + $40</output></label>
+        <input id="split" type="range" min="1" max="99" value="60" aria-label="First payment in dollars">
+        <a class="enter" href="#fault"><svg><use href="#down"/></svg>Run the report</a>
+      </div>
+    </section>
+    <section id="fault">
+      <div>
+        <div class="label">The double count</div>
+        <h2>Where did<br> <em>$200 come from?</em></h2>
+        <p>Join the invoice to both receipts and its $100 price appears on two rows. The report adds both. Now a family that paid in full looks like it still owes $100.</p>
+        <a class="enter" href="#proof"><svg><use href="#down"/></svg>Group payments by invoice</a>
+      </div>
+    </section>
+    <section id="proof">
+      <div>
+        <div class="label">Reconciled &nbsp; / &nbsp; dbt · DuckDB</div>
+        <h2>Paid in <em>full.</em></h2>
+        <p>I add up the payments before joining them to the invoice. One bill, one row. The balance is back to zero.</p>
+        <p id="equation">$100 − ($60 + $40) = $0</p>
+        <a class="enter" href="#work"><svg><use href="#down"/></svg>See the real migration</a>
+      </div>
+    </section>
+    <section id="work">
+      <div>
+        <div class="label">Selected work</div>
+        <div class="projects" aria-live="polite">
+          <article>
+            <h2>Billing <br><em>migration.</em></h2>
+            <p>Migrated invoices, receipts and transactions from NetSuite to LittleLives V2. Reconciled revenue totals across both systems down to the last cent.</p>
+            <small>Python · PostgreSQL · SQL</small>
+          </article>
+          <article hidden>
+            <h2>Shared <br><em>lakehouse.</em></h2>
+            <p>Built a common writer for tenant data. Every job checks its partition rules before writing to Iceberg, so a schema change can’t silently break downstream queries.</p>
+            <small>AWS Glue · Spark · Iceberg · Athena</small>
+          </article>
+          <article hidden>
+            <h2>Retail <br><em>streaming.</em></h2>
+            <p>Built a pipeline for 400,000 retail events per hour. Dynamic resource allocation cut compute costs by 40%, and reports landed 70% faster.</p>
+            <small>Azure Event Hubs · Data Factory · Power BI</small>
+          </article>
+        </div>
+        <div class="pager">
+          <button aria-label="Previous project"><svg><use href="#down"/></svg></button>
+          <span class="label">01 / 03</span>
+          <button aria-label="Next project"><svg><use href="#down"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <div>
+        <div class="label">About the engineer</div>
+        <h2>I’m Thach <em>Anh.</em></h2>
+        <p>From Hanoi, I lead data platform delivery at LittleLives, from the first change in a database to the numbers on a school’s dashboard.</p>
+        <p>My favorite part is tracking down a mismatch and building the check that catches it next time.</p>
+        <div class="links">
+          <a href="https://github.com/Rtunc" aria-label="GitHub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="social"><path d="M12 .8a11.4 11.4 0 0 0-3.6 22.22c.57.11.78-.24.78-.54v-2.12c-3.17.69-3.84-1.35-3.84-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.14.08 1.74 1.18 1.74 1.18 1.02 1.74 2.67 1.24 3.32.95.1-.74.4-1.24.73-1.53-2.53-.29-5.2-1.27-5.2-5.64 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.46.11-3.03 0 0 .96-.31 3.14 1.17a10.86 10.86 0 0 1 5.72 0c2.18-1.48 3.13-1.17 3.13-1.17.62 1.57.23 2.74.11 3.03a4.4 4.4 0 0 1 1.18 3.07c0 4.38-2.67 5.34-5.21 5.62.41.36.78 1.05.78 2.12v3.14c0 .3.2.66.79.54A11.4 11.4 0 0 0 12 .8Z"/></svg></a>
+          <a href="https://www.linkedin.com/in/ntanta" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="social"><path fill-rule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5Zm1.6 7.9h3.1v10.1H4.6zm1.56-5A1.81 1.81 0 1 0 6.16 8a1.81 1.81 0 0 0 0-3.62zm4.04 5h3v1.38c.44-.8 1.45-1.64 3-1.64 3.2 0 3.8 2.12 3.8 4.88v5.48h-3.13v-4.88c0-1.17-.02-2.67-1.63-2.67-1.64 0-1.9 1.27-1.9 2.59v4.96H10.2z"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <div>
+        <div class="label">Skills</div>
+        <h2>My <em>toolkit.</em></h2>
+        <div class="tools">
+          <button aria-pressed="true">Pipelines<small>Python, PySpark, Airflow, AWS Glue</small></button>
+          <button aria-pressed="false">Storage<small>PostgreSQL, Iceberg, S3, BigQuery</small></button>
+          <button aria-pressed="false">Cloud<small>AWS, Azure, Terraform, Kubernetes</small></button>
+          <button aria-pressed="false">Analytics<small>SQL, dbt, Cube.js, Grafana</small></button>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div>
+        <div class="label">Contact</div>
+        <h2>Let’s <em>talk.</em></h2>
+        <a class="email" href="mailto:nta.thachanh@gmail.com">nta.thachanh@gmail.com <svg><use href="#up"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <div id="readout" class="label" aria-hidden="true"></div>
+  <footer class="label">
+    <a href="#story"><svg><use href="#down"/></svg><span>Scroll to explore</span></a>
+    <aside aria-label="Chapter navigation"></aside>
+    <button id="sound" aria-pressed="false"><i></i><i></i><i></i><i></i><i></i><span>Sound off</span></button>
+  </footer>
+  <dialog aria-label="Commands">
+    <form method="dialog">
+      <input placeholder="Type a command…" aria-label="Command" autocomplete="off" autofocus>
+      <button aria-label="Close">Esc</button>
+    </form>
+    <div></div>
+    <p hidden>No matching command</p>
+  </dialog>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol>
+  </svg>
+</body>
+</html>
